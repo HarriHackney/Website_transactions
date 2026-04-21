@@ -1,6 +1,8 @@
 # Website_transactions
 Repository for the Hackney website transactions strand 
 
+3 month goal: to have a kicked off a focused discovery with a well defined scope. 
+
 ## About: 
 
 A squad dedicated to exploring the strategic expansion of the Website's remit, tackling the 156 webforms hosted across 8 different platforms, as well as the 163 downloadable forms on google docs/ PDFs etc. 
